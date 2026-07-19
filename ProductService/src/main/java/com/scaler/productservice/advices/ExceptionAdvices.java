@@ -17,4 +17,12 @@ public class ExceptionAdvices {
 
         return  err;
     }
+
+    @ExceptionHandler(IllegalArgumentException.class)
+    public ErrorResponse handleBadInput(IllegalArgumentException e){
+        ErrorResponse err = new ErrorResponse();
+        err.setStatus("ERROR");
+        err.setMessage(e.getMessage());
+        return err;
+    }
 }
