@@ -9,6 +9,7 @@ public class FilterFactory {
         return switch(key) {
             case "ram" -> new RamFilter();
             case "brand" -> new BrandFilter();
+            case "in_stock" -> new InStockFilter();
             case null, default ->  null;
         };
     }
