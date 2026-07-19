@@ -92,7 +92,7 @@ public class ProductController {
     }
 
     //custom mapping
-    @RequestMapping(name ="GANESH" , value = "")
+    @RequestMapping(name ="customCatchAll" , value = "")
     public String getMeEverything(){
       return "Hello!! You are calling custom http request method";
     }
