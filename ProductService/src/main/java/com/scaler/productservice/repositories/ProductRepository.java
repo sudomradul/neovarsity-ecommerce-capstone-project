@@ -46,4 +46,7 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
     Page<Product> findAllByTitleContainingAndCategory_Id(
             String title, Long categoryId, Pageable pageable
     );
+
+    @Query("select p from Product p where p.stockQuantity <= p.lowStockThreshold")
+    List<Product> findLowStock();
 }

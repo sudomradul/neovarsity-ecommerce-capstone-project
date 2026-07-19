@@ -18,6 +18,8 @@ public class Product extends BaseModel{
     private String imageUrl;
     private Double averageRating;
     private Integer ratingCount;
+    private int stockQuantity;
+    private int lowStockThreshold;
 
     @ManyToOne(cascade = {CascadeType.PERSIST})
     private Category category;
