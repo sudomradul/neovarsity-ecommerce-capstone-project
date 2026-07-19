@@ -9,7 +9,7 @@ public class SorterFactory {
             case PRICE_HIGH_TO_LOW -> new PriceHightToLowSorter();
             case RELEVANCE -> new RelevanceSorter();
             case POPULARITY -> new PopularitySorter();
-            case RATING_LOW_TO_HIGH -> new RatingHighToLow();
+            case RATING_LOW_TO_HIGH -> new RatingLowToHigh();
             case RATING_HIGH_TO_LOW -> new RatingHighToLow();
             case null, default -> throw new IllegalStateException("Unexpected value: " + criteria);
         };
