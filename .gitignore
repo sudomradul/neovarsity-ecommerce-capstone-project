@@ -1,0 +1,15 @@
+# Build output (each service also has its own copy of this rule;
+# kept here too since ProductService's .gitignore doesn't set it)
+target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs (each service also ignores build output; this covers editor state)
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.jpb/
